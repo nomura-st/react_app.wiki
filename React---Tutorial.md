@@ -14,3 +14,8 @@ class Welcome extends React.Component {
   }
 }
 ```
+
+使い方
+```
+const element = <Welcome name="Sara" />;
+```

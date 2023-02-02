@@ -54,23 +54,24 @@ class Clock extends React.Component {
   componentDidMount() {
 // コンポーネントがDOM として描画されるとき
 // setIntervalでstateを定期更新など
+
+    // ★★★  stateの更新は以下のように
+    // state: 1つ前のstate
+    // props: 更新が適用される時点での props 
+    this.setState((state, props) => ({
+      counter: state.counter + props.increment
+    }));
   }
 
   componentWillUnmount() {
 // コンポーネントが生成したDOM が削除されるとき
   }
 
-// stateの更新は以下のように
-// state: 1つ前のstate
-// props: 更新が適用される時点での props 
-this.setState((state, props) => ({
-  counter: state.counter + props.increment
-}));
 
   render() {
     return (
 // コンポーネント本体
-// this.state.xxxx のように使う
+// ★★★  this.state.xxxx のように使う
     );
   }
 }

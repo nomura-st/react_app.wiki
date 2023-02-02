@@ -21,3 +21,9 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 const element = <Welcome name="Sara" />;
 root.render(element);
 ```
+
+-- props
+- 
+```
+<Welcome name="Sara" /> → ・・・ function Welcome(props) ・・・　、 ・・・ render() {return <h1>Hello, {this.props.name}</h1>;}・・・
+```

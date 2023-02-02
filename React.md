@@ -16,6 +16,12 @@ module.exports = {
   plugins: [require("daisyui")],
 }
 ```
+src/index.css の先頭に以下を追加。
+```
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
 
 postcss.config.cjs を追加。
 ```

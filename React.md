@@ -37,3 +37,14 @@ npm run build
 npm run dev   
 ```
 
+
+# その他
+## 追加ライブラリ
+- react-datepicker
+
+```
+npm i -D react-datepicker 
+npm i --save-dev @types/react-datepicker
+```
+
+

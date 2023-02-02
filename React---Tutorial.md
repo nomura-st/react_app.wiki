@@ -23,7 +23,7 @@ root.render(element);
 ```
 
 ### props
-コンポーネントに渡す引数。内部から変更はできない
+コンポーネントに渡す引数。内部から変更はできない。オブジェクトも渡せる
 ```
 <Welcome name="Sara" /> 
 → ・・・ function Welcome(props){ return <h1>Hello, {props.name}</h1>; }

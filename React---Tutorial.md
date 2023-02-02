@@ -31,3 +31,47 @@ root.render(element);
 ```
 
 ### state
+クラスコンポーネントで使用する [state](https://ja.reactjs.org/docs/state-and-lifecycle.html#using-state-correctly)
+- state を直接変更しない
+  - 代わりに setState() を使用
+  - this.state に直接代入してよい唯一の場所はコンストラクタ
+- state の更新は非同期に行われる可能性がある
+  - 複数の setState() 呼び出しを 1 度の更新にまとめて処理することがあります
+- state の更新はマージされる
+  - setState() を呼び出した場合、React は与えられたオブジェクトを現在の state にマージします
+
+```
+class Clock extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {xxxx: ....};  // ★★★  stateの初期化
+
+// クラスにフィールド追加するのは自由
+// this.aaa = xxx;
+// this.zzz = yyy;
+  }
+
+  componentDidMount() {
+// コンポーネントがDOM として描画されるとき
+// setIntervalでstateを定期更新など
+  }
+
+  componentWillUnmount() {
+// コンポーネントが生成したDOM が削除されるとき
+  }
+
+// stateの更新は以下のように
+// state: 1つ前のstate
+// props: 更新が適用される時点での props 
+this.setState((state, props) => ({
+  counter: state.counter + props.increment
+}));
+
+  render() {
+    return (
+// コンポーネント本体
+// this.state.xxxx のように使う
+    );
+  }
+}
+```

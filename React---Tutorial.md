@@ -22,8 +22,12 @@ const element = <Welcome name="Sara" />;
 root.render(element);
 ```
 
--- props
-- 
+### props
+コンポーネントに渡す引数。内部から変更はできない
 ```
-<Welcome name="Sara" /> → ・・・ function Welcome(props) ・・・　、 ・・・ render() {return <h1>Hello, {this.props.name}</h1>;}・・・
+<Welcome name="Sara" /> 
+→ ・・・ function Welcome(props){ return <h1>Hello, {props.name}</h1>; }
+→ ・・・ render() { return <h1>Hello, {this.props.name}</h1>; }
 ```
+
+### state

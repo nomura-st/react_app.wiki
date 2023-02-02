@@ -15,7 +15,9 @@ class Welcome extends React.Component {
 }
 ```
 
-使い方
+[コンポーネントの使い方](https://ja.reactjs.org/docs/components-and-props.html#rendering-a-component)
 ```
+const root = ReactDOM.createRoot(document.getElementById('root'));
 const element = <Welcome name="Sara" />;
+root.render(element);
 ```

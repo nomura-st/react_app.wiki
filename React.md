@@ -39,7 +39,7 @@ npm run dev
 
 
 # Prisma
-## DB変更
+## DB変更時
 ```
 npx prisma generate
 ```

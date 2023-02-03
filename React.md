@@ -38,6 +38,15 @@ npm run dev
 ```
 
 
+# Prisma
+## DB変更
+```
+npx prisma generate
+```
+
+
+
+
 # その他
 ## 追加ライブラリ
 - react-datepicker
